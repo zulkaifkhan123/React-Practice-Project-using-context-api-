@@ -1,16 +1,58 @@
-# React + Vite
+# Todo Application (React Practice Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+##  Introduction
+This is a React practice project in which I am practicing the `useContext` React Hook and building a Todo application.  
+The main goal of this project is to understand how the Context API (Application Programming Interface) works in React and how it helps in global state management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Purpose of This Project !
+- To learn and practice React Context API
+- To understand the `useContext` React Hook
+- To avoid prop drilling
+- To manage Todos using a global state
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Concepts Used
+- React.js
+- Context API (Application Programming Interface)
+- useContext Hook
+- useState Hook
+- Functional Components
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+- Add a new Todo
+- Update an existing Todo
+- Delete a Todo
+- Mark Todo as complete or incomplete
+- Global state management using Context API
+
+---
+
+## useContext Hook (Explanation)
+### Definition  
+The `useContext` Hook is used to access data from a React Context without passing props manually to each component.
+
+### Example
+```js
+const { todos, addTodo } = useTodo();
+```
+## How to Run the Project ?
+
+``` bash
+git clone <repository-url>
+npm install
+npm run dev
+```
+## What I Learned ?
+- How to create and use React Context
+- How to use the useContext Hook
+- How to manage global state in React
+- How to structure a React project properly
+
+## Author : 
+### Zulkaif Ahmad
+### BSCS Student | React Developer
