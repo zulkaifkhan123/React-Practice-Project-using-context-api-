@@ -4,13 +4,7 @@ import { contexter } from "./context/UseContext";
 import { useEffect } from "react";
 
 function App() {
-  let { 
-    Todos, 
-    addTodo, 
-    updateTodo, 
-    deleteTodo, 
-    toggleCommplete 
-  } = contexter();
+  let { Todos } = contexter();
   
   useEffect(() => {
   console.log("Todos state updated:", Todos);

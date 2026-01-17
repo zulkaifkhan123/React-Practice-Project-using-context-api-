@@ -6,10 +6,10 @@ function TodoForm() {
   const { addTodo } = contexter();
 
   const handleSubmit = (e) => {
-    e.preventDefault(); // Prevent page reload
-    if (input.trim() === "") return; // Prevent empty todos
+    e.preventDefault();
+    if (input.trim() === "") return; 
     addTodo(input);
-    setInput(""); // Clear input after adding
+    setInput(""); 
   };
 
   return (
